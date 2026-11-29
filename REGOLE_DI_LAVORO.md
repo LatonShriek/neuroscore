@@ -32,7 +32,7 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 - Scolarità non intera che cade tra due fasce: N/D.
 
 ## Stato attuale (29/11/2026)
-Contenitore sul ramo `rifattorizzazione`, con il solo test fittizio. Nessuna norma reale.
-`main` conserva la vecchia app: non unire finché i test necessari non sono inseriti e verificati.
+Contenitore su `main`, con il solo test fittizio. Nessuna norma reale.
+La vecchia app è nel ramo `vecchia-app`. La nuova non è pronta per l'uso clinico.
 Non ancora controllate le funzioni particolari delle pagine dei singoli test (es. inserimento item per item).
 Grafica: da fare dopo i test.
