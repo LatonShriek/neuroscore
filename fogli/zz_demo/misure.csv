@@ -1,0 +1,4 @@
+id;nome;trasformazione;decimali;min;max;richiede;verso
+a;Misura A (correzione);additiva;1;0;30;eta,scol;
+b;Misura B (punto z);z;2;0;100;eta;1
+diff;Differenza A - B (derivata);nessuna;0;;;;

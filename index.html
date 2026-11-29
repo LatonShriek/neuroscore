@@ -2,27 +2,35 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="refresh" content="0; url=neuroscore_unified.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NeuroScore</title>
-<style>
-body{background:#0f1117;color:#e8eaf0;font-family:'IBM Plex Sans',sans-serif;
-  display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}
-.box{text-align:center}
-.logo{font-family:monospace;font-size:13px;color:#4f8ef7;letter-spacing:.15em;margin-bottom:12px}
-h1{font-size:22px;font-weight:600;margin-bottom:20px}
-a{background:#4f8ef7;color:#fff;border-radius:8px;padding:12px 28px;text-decoration:none;font-size:14px;font-weight:600;margin:8px}
-a.sec{background:#222536;border:1px solid #2e3347;color:#e8eaf0}
-</style>
+<link rel="stylesheet" href="css/neuroscore.css">
 </head>
 <body>
-<div class="box">
-  <div class="logo">NEUROSCORE</div>
-  <h1>Scegli la modalità</h1>
-  <div>
-    <a href="neuroscore_unified.html">⚡ Scheda Unificata</a>
-    <a href="indice.html" class="sec">📋 Indice test</a>
-  </div>
-  <p style="font-size:12px;color:#555e7a;margin-top:20px">Reindirizzamento automatico alla scheda unificata…</p>
+<div id="barra">
+  <strong>NEUROSCORE</strong>
+  <label>Età (anni)<input id="eta" inputmode="decimal"></label>
+  <label>Scolarità (anni)<input id="scol" inputmode="decimal"></label>
+  <label>Sesso<select id="sesso"><option value="">—</option><option>M</option><option>F</option></select></label>
+  <a id="tutti" href="index.html" hidden>← Tutti i test</a>
 </div>
+<main>
+  <div id="test"></div>
+  <p><button id="copia-elenco">Copia come elenco</button> <button id="copia-tabella">Copia come tabella</button> <span id="messaggio" role="status"></span></p>
+  <textarea id="anteprima" readonly aria-label="Anteprima del testo copiato"></textarea>
+</main>
+
+<!-- Motore -->
+<script src="js/core/namespace.js"></script>
+<script src="js/core/numeri.js"></script>
+<script src="js/core/regole.js"></script>
+<script src="js/core/motore.js"></script>
+<script src="js/core/registro.js"></script>
+<!-- Test: una riga per file (togliere zz_demo prima dell'uso reale) -->
+<script src="norme/zz_demo.js"></script>
+<!-- Interfaccia -->
+<script src="js/ui/output.js"></script>
+<script src="js/ui/appunti.js"></script>
+<script src="js/ui/scheda.js"></script>
 </body>
 </html>

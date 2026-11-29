@@ -1,0 +1,6 @@
+misura;tipo;sesso;eta_min;eta_max;scol_min;scol_max;op1;val1;op2;val2;risultato;interpretazione;livello
+a;Esempio ES;*;*;*;*;*;<;10;;;0;Fascia fittizia bassa;alterato
+a;Esempio ES;*;*;*;*;*;>=;10;<;15;1;Fascia fittizia limite;limite
+a;Esempio ES;*;*;*;*;*;>=;15;;;4;Fascia fittizia alta;norma
+b;Esempio fascia z;*;*;*;*;*;<;-1;;;bassa;Fascia fittizia bassa;alterato
+b;Esempio fascia z;*;*;*;*;*;>=;-1;;;alta;Fascia fittizia alta;norma

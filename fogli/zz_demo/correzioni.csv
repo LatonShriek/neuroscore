@@ -1,0 +1,5 @@
+misura;sesso;eta_min;eta_max;scol_min;scol_max;correzione
+a;*;20;59;0;8;1,5
+a;*;20;59;9;25;-0,5
+a;*;60;89;0;8;2,5
+a;*;60;89;9;25;

@@ -1,0 +1,16 @@
+# NeuroScore
+Aprire `index.html`. Pagina di un solo test: clic sul suo nome.
+**Contiene solo un test fittizio: non usare in clinica.**
+
+| Cartella | Contenuto |
+|---|---|
+| `js/core/` | motore di calcolo |
+| `js/ui/` | scheda, due modelli di output (`output.js`), appunti |
+| `fogli/<test>/` | fogli di ogni test (fonte modificabile); `_modello/` è quello vuoto |
+| `norme/` | file generati dai fogli |
+| `tools/` | convertitore fogli -> norme |
+| `tests/` | controlli (richiedono Node, non serve per usare l'app) |
+| `docs/` | come compilare i fogli |
+
+Nuovo test: copiare `fogli/_modello`, compilare, `node tools/converti.js`,
+aggiungere la riga in `index.html`, `node tests/run.js`.
