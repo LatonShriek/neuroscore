@@ -171,6 +171,98 @@ const scheda = {
    "trasformazione": "nessuna",
    "decimali": 0,
    "conversioni": []
+  },
+  {
+   "id": "p",
+   "nome": "Misura C (prove con pulsanti)",
+   "trasformazione": "nessuna",
+   "decimali": 1,
+   "min": 0,
+   "max": 5,
+   "prove": {
+    "elementi": [
+     {
+      "id": "1",
+      "nome": "1",
+      "opzioni": [
+       {
+        "testo": "0",
+        "valore": 0
+       },
+       {
+        "testo": "1",
+        "valore": 1
+       },
+       {
+        "testo": "2",
+        "valore": 2
+       }
+      ]
+     },
+     {
+      "id": "2",
+      "nome": "2",
+      "opzioni": [
+       {
+        "testo": "errato",
+        "valore": 0
+       },
+       {
+        "testo": "corretto",
+        "valore": 1
+       }
+      ]
+     },
+     {
+      "id": "3",
+      "nome": "3",
+      "opzioni": [
+       {
+        "testo": "0",
+        "valore": 0
+       },
+       {
+        "testo": "0,5",
+        "valore": 0.5
+       },
+       {
+        "testo": "1",
+        "valore": 1
+       },
+       {
+        "testo": "1,5",
+        "valore": 1.5
+       },
+       {
+        "testo": "2",
+        "valore": 2
+       }
+      ]
+     }
+    ]
+   },
+   "conversioni": []
+  },
+  {
+   "id": "m",
+   "nome": "Misura D (menu)",
+   "trasformazione": "nessuna",
+   "decimali": 0,
+   "opzioni": [
+    {
+     "testo": "basso",
+     "valore": 0
+    },
+    {
+     "testo": "medio",
+     "valore": 1
+    },
+    {
+     "testo": "alto",
+     "valore": 2
+    }
+   ],
+   "conversioni": []
   }
  ]
 };

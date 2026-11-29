@@ -21,6 +21,7 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 ## Piano
 - [x] 1. Contenitori e struttura, con test fittizio
 - [x] 1b. Funzioni di base della vecchia scheda: NE nel referto, report automatico, Cancella tutto, contatore, ricerca e filtri, formato degli output, derivate dai corretti, soglie da formula
+- [x] 1c. Punteggi per singola prova (pulsanti, menu, pesi, regole di arresto), totali, azzera test
 - [x] 2. Struttura approvata (i modelli di output restano provvisori)
 - [ ] 3. Primo test reale (pilota), poi un secondo più complesso
 - [ ] 4. Altri test, a piccoli lotti
@@ -34,5 +35,6 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 ## Stato attuale (29/11/2026)
 Contenitore su `main`, con il solo test fittizio. Nessuna norma reale.
 La vecchia app è nel ramo `vecchia-app`. La nuova non è pronta per l'uso clinico.
-Non ancora controllate le funzioni particolari delle pagine dei singoli test (es. inserimento item per item).
+Pagine dei singoli test: esaminate a campione per le funzioni di inserimento; ogni test va ricontrollato quando lo si inserisce.
+Non riprodotti: tavole normative a schermo e stimoli o istruzioni delle vecchie pagine.
 Grafica: da fare dopo i test.

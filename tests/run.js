@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const assert = require('assert/strict');
 const radice = path.join(__dirname, '..');
-['namespace', 'numeri', 'regole', 'motore', 'registro'].forEach((f) => require(`../js/core/${f}.js`));
+['namespace', 'numeri', 'regole', 'prove', 'motore', 'registro'].forEach((f) => require(`../js/core/${f}.js`));
 require('../js/ui/output.js');
 const { csv, num, genera, cartelle } = require('../tools/converti.js');
 const NS = globalThis.NS;
@@ -78,7 +78,11 @@ cartelle().forEach((c) => {
   prova(c + ': ha casi di prova', () => assert.ok(casi.length));
   casi.forEach((k) => prova(`${c}: ${k.caso}`, () => {
     const m = test.misure.find((x) => x.id === k.misura);
-    const r = NS.core.motore.calcolaMisura(m, { [m.id]: k.grezzo }, { eta: num(k.eta), scol: num(k.scol), sesso: k.sesso || null });
+    // nei casi con prove il grezzo si scrive "v1|v2|v3", nell'ordine di prove.csv
+    const dati = m.prove && k.grezzo.includes('|')
+      ? Object.fromEntries(k.grezzo.split('|').map((v, i) => [NS.core.prove.chiave(m, m.prove.elementi[i]), v]))
+      : { [m.id]: k.grezzo };
+    const r = NS.core.motore.calcolaMisura(m, dati, { eta: num(k.eta), scol: num(k.scol), sesso: k.sesso || null });
     if (k.atteso_corretto === 'N/D') return assert.equal(r.stato, 'nd');
     assert.equal(r.valore, num(k.atteso_corretto));
     if (k.tipo) assert.equal(r.esiti.find((e) => e.tipo === k.tipo).risultato, k.atteso_risultato);
@@ -98,6 +102,34 @@ prova('soglia da formula', () => {
   assert.equal(calc(m, '10', { eta: 5 }).esiti[0].risultato, 'entro');
   assert.equal(calc(m, '11', { eta: 5 }).esiti[0].risultato, null);
   assert.equal(calc(m, '1', {}).esiti[0].risultato, null);
+});
+
+// Prove e totali
+const si = [{ testo: 'no', valore: 0 }, { testo: 'sì', valore: 1 }];
+const conProve = (extra = {}) => ({ id: 'x', trasformazione: 'nessuna', decimali: 0,
+  prove: { elementi: ['1', '2', '3'].map((id) => ({ id, nome: id, opzioni: si })), ...extra } });
+const p3 = (...v) => Object.fromEntries(v.map((x, i) => ['x#' + (i + 1), x]));
+const mis = (m, g) => NS.core.motore.calcolaMisura(m, g, {});
+prova('totale delle prove, zero compreso', () => { assert.equal(mis(conProve(), p3('1', '0', '1')).valore, 2); assert.equal(mis(conProve(), p3('0', '0', '0')).valore, 0); });
+prova('totale incompleto -> N/D, anche con totale scritto', () => {
+  const r = mis(conProve(), { x: '3', ...p3('1', '1', '') });
+  assert.equal(r.stato, 'nd'); assert.equal(r.motivo, 'prove incomplete: 2 di 3');
+});
+prova('totale scritto a mano se non ci sono prove', () => { assert.equal(mis(conProve(), { x: '3' }).valore, 3); assert.equal(mis(conProve(), {}).stato, 'vuoto'); });
+prova('valore di prova non ammesso', () => assert.equal(mis(conProve(), p3('1', '7', '0')).stato, 'nd'));
+prova('regola di arresto', () => assert.equal(mis(conProve({ parziale: true, regola: (v) => (v[0] === 0 && v[1] === 0 ? 0 : NaN) }), p3('0', '0', '')).valore, 0));
+prova('pesi decimali', () => {
+  const m = conProve(); m.decimali = 2; m.prove.elementi.forEach((e) => { e.opzioni = [{ testo: 'a', valore: 0.53 }]; });
+  assert.equal(mis(m, p3('0.53', '0.53', '0.53')).valore, 1.59);
+});
+prova('indice e totale corretto da prove: mai da un totale parziale; grezzo nel referto', () => {
+  const t = { nome: 'T', stato: 'fittizio', misure: [{ ...conProve(), nome: 'p' },
+    { id: 'tot', nome: 't', trasformazione: 'additiva', decimali: 0, correzioni: [{ ...T, correzione: 1 }], derivata: { da: ['x'], calcola: (a) => a * 2 } }] };
+  const calc2 = (g) => NS.core.motore.calcolaTest(t, g, {});
+  assert.equal(calc2({ x: '3', ...p3('1', '', '') })[1].stato, 'vuoto');
+  const r = calc2(p3('1', '1', '1'));
+  assert.equal(r[1].valore, 7);
+  assert.match(NS.ui.output.elenco([{ test: t, risultati: r }]), /T — t \[FITTIZIO\]: 6 → 7/);
 });
 
 // 5. Output

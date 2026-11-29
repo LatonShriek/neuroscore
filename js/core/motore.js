@@ -39,30 +39,37 @@
 
   function calcolaMisura(m, grezzi, d, fatti = {}) {
     let g;
+    let daProve = false;
     if (m.derivata) {
       // derivata.usa = 'corretto' -> parte dai punteggi corretti già calcolati
       const parti = m.derivata.da.map((id) => (m.derivata.usa === 'corretto'
         ? (fatti[id] && fatti[id].stato === 'ok' ? fatti[id].valore : null)
-        : numeri.leggi(grezzi[id])));
+        // totale ottenuto dalle prove, se c'è; altrimenti il valore scritto
+        : (fatti[id] && fatti[id].daProve ? fatti[id].grezzo ?? null : numeri.leggi(grezzi[id]))));
       if (parti.some((p) => p == null)) return { stato: 'vuoto', esiti: [] };
       g = m.derivata.calcola(...parti);
       if (!Number.isFinite(g)) return nd('valore derivato non calcolabile');
     } else {
-      const testo = String(grezzi[m.id] == null ? '' : grezzi[m.id]).trim();
+      const p = m.prove ? NS.core.prove.totale(m, grezzi) : null;
+      if (p && p.errore) return Object.assign(nd(p.errore), { daProve: true });
+      if (p && p.fatte && (m.min != null && p.valore < m.min || m.max != null && p.valore > m.max)) return Object.assign(nd('totale fuori intervallo'), { daProve: true });
+      // con almeno una prova compilata vale il totale; altrimenti il totale scritto a mano
+      const testo = String((p && p.fatte ? p.valore : grezzi[m.id]) ?? '').trim();
+      daProve = !!(p && p.fatte);
       if (!testo) return { stato: 'vuoto', esiti: [] };
       g = numeri.leggi(testo);
       if (g == null) return nd('valore non numerico');
       if ((m.min != null && g < m.min) || (m.max != null && g > m.max)) return nd('grezzo fuori intervallo');
     }
     for (const campo of m.richiede || []) {
-      if (d[campo] == null || d[campo] === '') return Object.assign(nd('dato anagrafico mancante: ' + campo), { grezzo: g });
+      if (d[campo] == null || d[campo] === '') return Object.assign(nd('dato anagrafico mancante: ' + campo), { grezzo: g, daProve });
     }
     const t = TRASFORMAZIONI[m.trasformazione];
     if (!t) return nd('trasformazione sconosciuta');
     const r = t(g, d, m);
-    if (r.errore) return Object.assign(nd(r.errore), { grezzo: g });
+    if (r.errore) return Object.assign(nd(r.errore), { grezzo: g, daProve });
     const valore = numeri.arrotonda(r.valore, m.decimali);
-    return { stato: 'ok', grezzo: g, valore, esiti: converti(m, valore, d) };
+    return { stato: 'ok', grezzo: g, daProve, valore, esiti: converti(m, valore, d) };
   }
 
   function calcolaTest(test, grezzi, d) {

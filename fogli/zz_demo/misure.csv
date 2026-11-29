@@ -1,4 +1,6 @@
-id;nome;trasformazione;decimali;min;max;richiede;verso
+id;nome;trasformazione;decimali;min;max;richiede;verso;opzioni
 a;Misura A (correzione);additiva;1;0;30;eta,scol;
 b;Misura B (punto z);z;2;0;100;eta;1
 diff;Differenza A - B (derivata);nessuna;0;;;;
+p;Misura C (prove con pulsanti);nessuna;1;0;5;;;
+m;Misura D (menu);nessuna;0;;;;;basso=0|medio=1|alto=2

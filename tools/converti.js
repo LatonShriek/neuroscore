@@ -54,7 +54,8 @@ function scheda(cartella) {
   const corr = leggiFoglio('correzioni'), stat = leggiFoglio('statistiche'), conv = leggiFoglio('conversioni');
   const misure = leggiFoglio('misure');
   const noti = new Set(misure.map((m) => m.id));
-  [...corr, ...stat, ...conv].forEach((r) => { if (!noti.has(r.misura)) throw new Error(`${r._dove}: misura sconosciuta "${r.misura}"`); });
+  const prove = leggiFoglio('prove');
+  [...corr, ...stat, ...conv, ...prove].forEach((r) => { if (!noti.has(r.misura)) throw new Error(`${r._dove}: misura sconosciuta "${r.misura}"`); });
   t.misure = misure.map((m) => {
     const o = { id: m.id, nome: m.nome, trasformazione: m.trasformazione };
     if (!m.decimali) throw new Error(`${m._dove}: decimali vuoto (numero, oppure "nessuno")`);
@@ -64,6 +65,23 @@ function scheda(cartella) {
     const di = (l) => l.filter((r) => r.misura === m.id);
     if (di(corr).length) o.correzioni = di(corr).map((r) => Object.assign(fascia(r), { correzione: num(r.correzione, r._dove) }));
     if (di(stat).length) o.statistiche = di(stat).map((r) => Object.assign(fascia(r), { media: num(r.media, r._dove), ds: num(r.ds, r._dove) }));
+    // opzioni: "0|1|2" oppure "testo=valore|testo=valore"
+    const opzioni = (s, dove) => s.split('|').map((x) => {
+      const i = x.lastIndexOf('=');
+      const testo = (i < 0 ? x : x.slice(0, i)).trim();
+      const valore = num((i < 0 ? x : x.slice(i + 1)).trim(), dove);
+      if (!testo || valore == null) throw new Error(`${dove}: opzione non valida "${x}"`);
+      return { testo, valore };
+    });
+    if (m.opzioni) o.opzioni = opzioni(m.opzioni, m._dove);
+    if (di(prove).length) {
+      o.prove = { elementi: di(prove).map((r) => {
+        const e = { id: r.prova, nome: r.nome || r.prova };
+        if (r.opzioni) e.opzioni = opzioni(r.opzioni, r._dove);
+        ['min', 'max'].forEach((k) => { if (r[k]) e[k] = num(r[k], r._dove); });
+        return e;
+      }) };
+    }
     o.conversioni = di(conv).map((r) => {
       if (!r.tipo || !r.risultato || !r.op1) throw new Error(`${r._dove}: tipo, op1 e risultato sono obbligatori`);
       const c = Object.assign({ tipo: r.tipo }, fascia(r), { op1: operatore(r.op1), val1: num(r.val1, r._dove), op2: operatore(r.op2), val2: num(r.val2, r._dove), risultato: r.risultato, interpretazione: r.interpretazione });

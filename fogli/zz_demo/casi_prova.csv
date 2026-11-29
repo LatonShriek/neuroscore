@@ -4,3 +4,5 @@ soglia 15 inclusa;40;13;M;a;15,5;15;Esempio ES;4
 cella vuota;70;13;F;a;20;N/D;;
 fuori fascia;95;8;F;a;20;N/D;;
 punto z;70;8;M;b;30;-1,5;Esempio fascia z;bassa
+prove complete;;;;p;2|1|0,5;3,5;;
+prove incomplete;;;;p;2||0,5;N/D;;

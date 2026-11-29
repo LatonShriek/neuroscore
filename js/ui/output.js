@@ -16,8 +16,9 @@
         const corretto = r.stato !== 'ok' ? 'N/D' : diretto(r.misura) ? '—' : fmt(r.valore) + ast;
         return Object.assign({
           nome: test.misure.length > 1 ? test.nome + ' — ' + r.misura.nome : test.nome,
-          derivata: !!r.misura.derivata,
-          grezzo: r.misura.derivata ? '—' : (fmt(r.grezzo) || 'N/D') + (diretto(r.misura) ? ast : ''),
+          // indice senza correzione: non ha un grezzo proprio. Un totale poi corretto lo mostra.
+          derivata: !!r.misura.derivata && r.misura.trasformazione === 'nessuna',
+          grezzo: r.misura.derivata && r.misura.trasformazione === 'nessuna' ? '—' : (fmt(r.grezzo) || 'N/D') + (diretto(r.misura) ? ast : ''),
           corretto,
           esito: r.esiti.map(esito).join('; ') || '—',
           interpretazione: r.stato === 'ok' ? [...new Set(r.esiti.map((e) => e.interpretazione).filter(Boolean))].join('; ') || '—' : 'N/D',
