@@ -19,6 +19,7 @@ Differenza rispetto al modello: non c'è una baseline dei risultati vecchi, perc
 3. `main` sostituito con il contenitore, dopo aver creato `vecchia-app`.
 4. Singole prove, totali, azzera test. Controlli: 32 superati; togliendo la regola sulle prove
    incomplete ne falliscono 3; prova in Chromium con dati fittizi senza errori JavaScript.
+5. TMT inserito dai fogli, come primo test reale, non verificato.
 
 ## Cosa è andato storto
 | Fatto | Regola |

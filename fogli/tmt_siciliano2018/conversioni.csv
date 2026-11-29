@@ -1,0 +1,21 @@
+misura;tipo;sesso;eta_min;eta_max;scol_min;scol_max;op1;val1;op2;val2;risultato;interpretazione;livello
+a;ES;*;*;*;*;*;>=;127;;;0;Deficit;alterato
+a;ES;*;*;*;*;*;>=;68;<=;126;1;Ai limiti della norma;limite
+a;ES;*;*;*;*;*;>=;54;<=;67;2;Nella norma medio-bassa;norma
+a;ES;*;*;*;*;*;>=;42;<=;53;3;Nella norma;norma
+a;ES;*;*;*;*;*;<;42;;;4;Nella norma;norma
+b;ES;*;*;*;*;*;>=;294;;;0;Deficit;alterato
+b;ES;*;*;*;*;*;>=;170;<=;293;1;Ai limiti della norma;limite
+b;ES;*;*;*;*;*;>=;128;<=;169;2;Nella norma medio-bassa;norma
+b;ES;*;*;*;*;*;>=;103;<=;127;3;Nella norma;norma
+b;ES;*;*;*;*;*;<;103;;;4;Nella norma;norma
+bma;ES;*;*;*;*;*;>=;163;;;0;Deficit;alterato
+bma;ES;*;*;*;*;*;>=;109;<=;162;1;Ai limiti della norma;limite
+bma;ES;*;*;*;*;*;>=;77;<=;108;2;Nella norma medio-bassa;norma
+bma;ES;*;*;*;*;*;>=;59;<=;76;3;Nella norma;norma
+bma;ES;*;*;*;*;*;<;59;;;4;Nella norma;norma
+bsa;ES;*;*;*;*;*;>=;4,96;;;0;Deficit;alterato
+bsa;ES;*;*;*;*;*;>=;3,75;<=;4,95;1;Ai limiti della norma;limite
+bsa;ES;*;*;*;*;*;>=;2,93;<=;3,74;2;Nella norma medio-bassa;norma
+bsa;ES;*;*;*;*;*;>=;2,34;<=;2,92;3;Nella norma;norma
+bsa;ES;*;*;*;*;*;<;2,34;;;4;Nella norma;norma

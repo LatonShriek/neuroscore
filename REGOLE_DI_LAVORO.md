@@ -36,7 +36,7 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 - Scolarità non intera che cade tra due fasce: N/D.
 
 ## Stato attuale (29/11/2026)
-- `main`: nuovo contenitore con il solo test fittizio. Nessuna norma reale. **Non pronto per l'uso clinico.**
+- `main`: nuovo contenitore con il TMT (Siciliano 2018, **non verificato**) e il test fittizio. **Non pronto per l'uso clinico.**
 - `vecchia-app`: copia della vecchia app (ultimo commit del 26/05/2026). Punteggi da ricontrollare a mano.
 - `rifattorizzazione`: ramo di passaggio, superato da `main`.
 - Le ricostruzioni di ottobre 2026 non sono in questi rami: i test si reinseriscono dalle fonti.
@@ -47,4 +47,4 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 - Ordine: contenitore funzionante, poi test, poi grafica.
 
 ## Prossimo passo
-Prova del contenitore da parte di Rodrigo, poi TMT come primo test (non ancora in questo repository).
+Prova del contenitore e verifica del TMT da parte di Rodrigo (casi calcolati a mano, decimali, asterischi, etichette).

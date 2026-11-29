@@ -1,0 +1,5 @@
+id;nome;trasformazione;decimali;min;max;richiede;verso
+a;Parte A (s);additiva;0;0;;eta,scol;
+b;Parte B (s);additiva;0;0;;eta,scol;
+bma;B − A;additiva;0;;;eta,scol;
+bsa;B / A;additiva;2;;;eta,scol;

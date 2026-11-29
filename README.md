@@ -1,6 +1,6 @@
 # NeuroScore
 Aprire `index.html`. Pagina di un solo test: clic sul suo nome.
-**Contiene solo un test fittizio: non usare in clinica.**
+**In costruzione: TMT non verificato e un test fittizio. Non usare in clinica.**
 
 | Cartella | Contenuto |
 |---|---|
@@ -16,6 +16,6 @@ Nuovo test: copiare `fogli/_modello`, compilare, `node tools/converti.js`,
 aggiungere la riga in `index.html`, `node tests/run.js`.
 
 Documenti: [regole, piano e stato](REGOLE_DI_LAVORO.md) · [compilare i fogli](docs/fogli.md) ·
-[registro del refactoring](docs/registro-refactoring.md)
+[registro del refactoring](docs/registro-refactoring.md) · [anomalie delle fonti](docs/anomalie.md)
 
 La vecchia app è nel ramo `vecchia-app`.

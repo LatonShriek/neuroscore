@@ -1,0 +1,10 @@
+caso;eta;scol;sesso;misura;grezzo;atteso_corretto;tipo;atteso_risultato
+A, 45 anni, scol 8;45;8;;a;50;50;ES;3
+A, soglia ES0;25;13;;a;107;127;ES;0
+A, sotto soglia ES0;25;13;;a;106;126;ES;1
+A, 42 è ES3;45;6;;a;42;42;ES;3
+A, 41 è ES4;45;6;;a;41;41;ES;4
+B, ultima cella;89;20;;b;200;148;ES;2
+B, cella con asterisco;20;5;;b;350;294;ES;0
+età non coperta;90;8;;a;50;N/D;;
+scolarità non coperta;50;0;;a;50;N/D;;
