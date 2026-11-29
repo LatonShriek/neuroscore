@@ -17,6 +17,9 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 9. Verificare lo stato reale del repository prima di lavorare.
 10. Nessun dato di pazienti nei file; nessun invio a servizi esterni.
 11. Uno stato diventa "verificato" solo con l'approvazione di Rodrigo.
+12. Pubblicare, o sostituire ciò che è online, solo su richiesta di Rodrigo.
+13. Spiegare in italiano, in modo semplice, breve e in passi ordinati.
+14. Ogni valore sospetto di una fonte si usa come stampato e si segnala.
 
 ## Piano
 - [x] 1. Contenitori e struttura, con test fittizio
@@ -33,8 +36,15 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 - Scolarità non intera che cade tra due fasce: N/D.
 
 ## Stato attuale (29/11/2026)
-Contenitore su `main`, con il solo test fittizio. Nessuna norma reale.
-La vecchia app è nel ramo `vecchia-app`. La nuova non è pronta per l'uso clinico.
-Pagine dei singoli test: esaminate a campione per le funzioni di inserimento; ogni test va ricontrollato quando lo si inserisce.
-Non riprodotti: tavole normative a schermo e stimoli o istruzioni delle vecchie pagine.
-Grafica: da fare dopo i test.
+- `main`: nuovo contenitore con il solo test fittizio. Nessuna norma reale. **Non pronto per l'uso clinico.**
+- `vecchia-app`: copia della vecchia app (ultimo commit del 26/05/2026). Punteggi da ricontrollare a mano.
+- `rifattorizzazione`: ramo di passaggio, superato da `main`.
+- Le ricostruzioni di ottobre 2026 non sono in questi rami: i test si reinseriscono dalle fonti.
+- Pagine dei singoli test: esaminate per campi e comandi, e alcune nel codice; ogni test va ricontrollato quando lo si inserisce.
+- Non riprodotti: tavole normative a schermo, stimoli e istruzioni delle vecchie pagine.
+- Da provare: incollaggio di elenco e tabella nel programma dei referti; uso sul PC di lavoro.
+- Non controllato: cosa mostra GitHub Pages.
+- Ordine: contenitore funzionante, poi test, poi grafica.
+
+## Prossimo passo
+Prova del contenitore da parte di Rodrigo, poi TMT come primo test (non ancora in questo repository).
