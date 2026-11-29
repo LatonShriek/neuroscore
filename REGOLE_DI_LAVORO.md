@@ -20,6 +20,7 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 12. Pubblicare, o sostituire ciò che è online, solo su richiesta di Rodrigo.
 13. Spiegare in italiano, in modo semplice, breve e in passi ordinati.
 14. Ogni valore sospetto di una fonte si usa come stampato e si segnala.
+15. I commit sono a nome di Rodrigo (identità GitHub LatonShriek), senza righe di coautore o di sessione.
 
 ## Piano
 - [x] 1. Contenitori e struttura, con test fittizio
