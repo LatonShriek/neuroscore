@@ -9,6 +9,10 @@
     const ids = new Set();
     (t.misure || []).forEach((m) => {
       if (!m.id || ids.has(m.id)) err.push('id misura mancante o doppio: ' + m.id);
+      if (m.derivata) m.derivata.da.forEach((x) => {
+        if (!(t.misure.some((y) => y.id === x))) err.push(m.id + ': derivata da misura sconosciuta ' + x);
+        else if (m.derivata.usa === 'corretto' && !ids.has(x)) err.push(m.id + ': ' + x + ' deve venire prima');
+      });
       ids.add(m.id);
       if (!NS.core.motore.TRASFORMAZIONI[m.trasformazione]) err.push(m.id + ': trasformazione sconosciuta');
       if (m.decimali === undefined) err.push(m.id + ': decimali da dichiarare (numero o null)');

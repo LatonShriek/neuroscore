@@ -3,6 +3,7 @@
 const scheda = {
  "id": "demo",
  "nome": "TEST FITTIZIO (solo prova)",
+ "autori": "Nessun autore",
  "dominio": "Dimostrazione",
  "fonte": "Numeri inventati per provare la struttura. Nessun valore clinico.",
  "stato": "fittizio",

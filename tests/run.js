@@ -37,6 +37,39 @@ cartelle().forEach((c) => {
 });
 prova('nessun file in norme/ senza fogli', () => assert.deepEqual(fs.readdirSync(path.join(radice, 'norme')).map((f) => f.replace('.js', '')).sort(), cartelle()));
 
+// Sovrapposizioni: stessa fascia anagrafica e stesso valore coperti da due righe
+function sovrapposizioni(test) {
+  const incrocio = (a, b, k) => {
+    const min = (r) => (r[k + '_min'] === '*' ? -Infinity : r[k + '_min']);
+    const max = (r) => (r[k + '_max'] === '*' ? Infinity : r[k + '_max']);
+    return min(a) <= max(b) && min(b) <= max(a);
+  };
+  const fasce = (a, b) => (a.sesso === '*' || b.sesso === '*' || a.sesso === b.sesso) && incrocio(a, b, 'eta') && incrocio(a, b, 'scol');
+  const trovate = [];
+  test.misure.forEach((m) => {
+    ['correzioni', 'statistiche', 'conversioni'].forEach((nome) => (m[nome] || []).forEach((a, i, tutte) => tutte.slice(i + 1).forEach((b) => {
+      if (!fasce(a, b)) return;
+      if (nome !== 'conversioni') return trovate.push(`${m.id}: ${nome}`);
+      if (a.tipo !== b.tipo) return;
+      const passo = m.decimali == null ? 0.001 : Math.pow(10, -m.decimali);
+      const punti = [a.val1, a.val2, b.val1, b.val2].filter((v) => typeof v === 'number')
+        .flatMap((v) => [v - passo, v, v + passo].map((x) => arrotonda(x, m.decimali)));
+      const x = punti.find((p) => NS.core.regole.limiti(a, p, {}) && NS.core.regole.limiti(b, p, {}));
+      if (x !== undefined) trovate.push(`${m.id}: ${a.tipo} al valore ${x}`);
+    })));
+  });
+  return [...new Set(trovate)];
+}
+prova('il controllo trova le sovrapposizioni', () => {
+  const r = (op1, val1) => ({ ...T, tipo: 'ES', op1, val1, op2: '', val2: null });
+  assert.equal(sovrapposizioni({ misure: [{ id: 'x', decimali: 0, conversioni: [r('<=', 5), r('>=', 5)] }] }).length, 1);
+  assert.equal(sovrapposizioni({ misure: [{ id: 'x', decimali: 0, conversioni: [r('<', 5), r('>=', 5)] }] }).length, 0);
+});
+cartelle().forEach((c) => prova(c + ': nessuna sovrapposizione', () => {
+  const id = csv(path.join(radice, 'fogli', c, 'test.csv')).find((r) => r.chiave === 'id').valore;
+  assert.deepEqual(sovrapposizioni(NS.tests.find((t) => t.id === id)), []);
+}));
+
 // 3. Casi di prova di ciascun test
 cartelle().forEach((c) => {
   const id = csv(path.join(radice, 'fogli', c, 'test.csv')).find((r) => r.chiave === 'id').valore;
@@ -52,12 +85,30 @@ cartelle().forEach((c) => {
   }));
 });
 
-// 4. Output
-prova('i due modelli di output', () => {
-  const test = { nome: 'P<', stato: 'fittizio', misure: [] };
-  const b = [{ test, risultati: [{ stato: 'ok', misura: { nome: 'm' }, grezzo: 1.5, valore: 2, esiti: [] }] }];
-  assert.match(NS.ui.output.elenco(b), /grezzo 1,5, corretto 2 \[FITTIZIO\]/);
+// 4. Funzioni del contenitore
+prova('derivata dai corretti', () => {
+  const ct = [{ ...T, correzione: 2 }];
+  const r = NS.core.motore.calcolaTest({ misure: [
+    { id: 'a', trasformazione: 'additiva', correzioni: ct, decimali: 0 },
+    { id: 'q', trasformazione: 'nessuna', decimali: 0, derivata: { da: ['a'], usa: 'corretto', calcola: (a) => a * 10 } }] }, { a: '1' }, {});
+  assert.equal(r[1].valore, 30);
+});
+prova('soglia da formula', () => {
+  const m = { conversioni: [{ ...T, tipo: 'cut-off', op1: '<=', val1: (d) => d.eta * 2, risultato: 'entro' }] };
+  assert.equal(calc(m, '10', { eta: 5 }).esiti[0].risultato, 'entro');
+  assert.equal(calc(m, '11', { eta: 5 }).esiti[0].risultato, null);
+  assert.equal(calc(m, '1', {}).esiti[0].risultato, null);
+});
+
+// 5. Output
+prova('i due modelli di output, con NE', () => {
+  const test = { nome: 'P<', autori: 'X', stato: 'fittizio', misure: [{}] };
+  const misura = { nome: 'm', trasformazione: 'additiva' };
+  const b = [{ test, risultati: [{ stato: 'ok', misura, grezzo: 1.5, valore: 2, esiti: [{ tipo: 'ES', risultato: 0, interpretazione: 'bassa', livello: 'alterato' }] }] },
+    { test, ne: true, risultati: [] }];
+  assert.equal(NS.ui.output.elenco(b), 'P< (X) [FITTIZIO]: 1,5 → 2* (ES 0 — bassa)\nP< (X) [FITTIZIO]: NE');
   assert.match(NS.ui.output.tabellaHTML(b), /P&lt;/);
+  assert.match(NS.ui.output.tabellaTesto(b), /\tNE\t/);
 });
 
 console.log(`${ok} controlli superati, ${ko} falliti`);

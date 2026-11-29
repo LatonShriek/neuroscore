@@ -20,6 +20,7 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 
 ## Piano
 - [x] 1. Contenitori e struttura, con test fittizio
+- [x] 1b. Funzioni di base della vecchia scheda: NE nel referto, report automatico, Cancella tutto, contatore, ricerca e filtri, formato degli output, derivate dai corretti, soglie da formula
 - [x] 2. Struttura approvata (i modelli di output restano provvisori)
 - [ ] 3. Primo test reale (pilota), poi un secondo più complesso
 - [ ] 4. Altri test, a piccoli lotti
@@ -31,5 +32,7 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 - Scolarità non intera che cade tra due fasce: N/D.
 
 ## Stato attuale (29/11/2026)
-Struttura sul ramo `rifattorizzazione`, con il solo test fittizio. Nessuna norma reale.
+Contenitore sul ramo `rifattorizzazione`, con il solo test fittizio. Nessuna norma reale.
 `main` conserva la vecchia app: non unire finché i test necessari non sono inseriti e verificati.
+Non ancora controllate le funzioni particolari delle pagine dei singoli test (es. inserimento item per item).
+Grafica: da fare dopo i test.

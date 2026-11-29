@@ -20,6 +20,8 @@ CSV con separatore `;` e virgola decimale. Da Excel salvare come **CSV UTF-8**.
 - **correzione, media, ds** vuote = cella non disponibile -> N/D.
 - **tipo**: nome dell'esito (ES, cut-off, z, PP, centile). Una misura può averne più di uno.
 - **livello** (colore): `norma`, `limite`, `alterato`, oppure vuoto.
-- Le misure derivate partono dai **grezzi**.
-- Il convertitore non controlla ancora buchi e sovrapposizioni dell'intera tabella:
-  l'app dà N/D quando un caso vi ricade.
+- Le misure derivate partono dai grezzi; con `usa: 'corretto'` in `speciali.js` dai corretti.
+- Una soglia calcolata si scrive in `speciali.js` sostituendo `val1` o `val2` con una funzione dei dati anagrafici.
+- In `test.csv`, `autori` è il testo breve usato nei referti.
+- I test automatici cercano le sovrapposizioni, ma non i buchi: per quelli l'app dà N/D.
+  Le soglie da formula non rientrano nel controllo automatico.

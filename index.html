@@ -15,8 +15,14 @@
   <a id="tutti" href="index.html" hidden>← Tutti i test</a>
 </div>
 <main>
+  <p id="anagrafica" role="status"></p>
+  <div id="filtri">
+    <input id="cerca" type="search" placeholder="Cerca per nome, autori, dominio" aria-label="Cerca">
+    <select id="f-dominio" aria-label="Dominio"><option value="">Tutti i domini</option></select>
+    <select id="f-stato" aria-label="Stato"><option value="">Tutti gli stati</option><option>verificato</option><option>non verificato</option><option>fittizio</option></select>
+  </div>
   <div id="test"></div>
-  <p><button id="copia-elenco">Copia come elenco</button> <button id="copia-tabella">Copia come tabella</button> <span id="messaggio" role="status"></span></p>
+  <p><button id="copia-elenco">Copia come elenco</button> <button id="copia-tabella">Copia come tabella</button> <button id="cancella">Cancella tutto</button> <span id="contatore"></span> <span id="messaggio" role="status"></span></p>
   <textarea id="anteprima" readonly aria-label="Anteprima del testo copiato"></textarea>
 </main>
 

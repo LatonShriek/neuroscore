@@ -12,9 +12,14 @@
       dentro(d.eta == null ? null : Math.floor(d.eta), riga.eta_min, riga.eta_max) &&
       dentro(d.scol, riga.scol_min, riga.scol_max);
   }
-  function limiti(riga, x) {
-    return [[riga.op1, riga.val1], [riga.op2, riga.val2]]
-      .every(([op, v]) => !op || OPERATORI[op](x, v));
+  // Un limite può essere una funzione dei dati anagrafici (soglia da formula, in speciali.js)
+  const soglia = (v, d) => (typeof v === 'function' ? v(d) : v);
+  function limiti(riga, x, d) {
+    return [[riga.op1, riga.val1], [riga.op2, riga.val2]].every(([op, v]) => {
+      if (!op) return true;
+      const s = soglia(v, d);
+      return Number.isFinite(s) && OPERATORI[op](x, s);
+    });
   }
   // Deve esistere UNA sola riga: zero -> N/D, più di una -> tabella sovrapposta.
   function unica(righe) {

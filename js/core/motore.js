@@ -31,16 +31,19 @@
     const tipi = [...new Set((m.conversioni || []).map((c) => c.tipo))];
     return tipi.map((tipo) => {
       const r = regole.unica(m.conversioni.filter(
-        (c) => c.tipo === tipo && regole.fascia(c, d) && regole.limiti(c, x)));
+        (c) => c.tipo === tipo && regole.fascia(c, d) && regole.limiti(c, x, d)));
       return r.errore ? { tipo, risultato: null, interpretazione: 'N/D', motivo: r.errore }
         : { tipo, risultato: r.riga.risultato, interpretazione: r.riga.interpretazione, livello: r.riga.livello };
     });
   }
 
-  function calcolaMisura(m, grezzi, d) {
+  function calcolaMisura(m, grezzi, d, fatti = {}) {
     let g;
     if (m.derivata) {
-      const parti = m.derivata.da.map((id) => numeri.leggi(grezzi[id]));
+      // derivata.usa = 'corretto' -> parte dai punteggi corretti già calcolati
+      const parti = m.derivata.da.map((id) => (m.derivata.usa === 'corretto'
+        ? (fatti[id] && fatti[id].stato === 'ok' ? fatti[id].valore : null)
+        : numeri.leggi(grezzi[id])));
       if (parti.some((p) => p == null)) return { stato: 'vuoto', esiti: [] };
       g = m.derivata.calcola(...parti);
       if (!Number.isFinite(g)) return nd('valore derivato non calcolabile');
@@ -63,7 +66,11 @@
   }
 
   function calcolaTest(test, grezzi, d) {
-    return test.misure.map((m) => Object.assign({ misura: m }, calcolaMisura(m, grezzi, d)));
+    const fatti = {};
+    return test.misure.map((m) => {
+      fatti[m.id] = calcolaMisura(m, grezzi, d, fatti);
+      return Object.assign({ misura: m }, fatti[m.id]);
+    });
   }
   NS.core.motore = { calcolaMisura, calcolaTest, TRASFORMAZIONI };
 })(globalThis.NS);

@@ -19,4 +19,6 @@ th,td{text-align:left;padding:5px 8px;border-top:1px solid var(--bordo)}
 tr[data-livello=norma] .i{color:var(--ok)} tr[data-livello=limite] .i{color:var(--medio)} tr[data-livello=alterato] .i{color:var(--male)}
 .escluso table{opacity:.35;pointer-events:none}
 .auto{color:var(--tenue)}
+[hidden]{display:none!important}
+button:disabled{opacity:.4;cursor:default}
 textarea{width:100%;box-sizing:border-box;min-height:120px}
