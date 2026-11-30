@@ -1,6 +1,6 @@
 # NeuroScore
 Aprire `index.html`. Pagina di un solo test: clic sul suo nome.
-**In costruzione: MoCA, TMT, Stroop, FCSRT-16 e RAVLT non verificati, più un test fittizio. Non usare in clinica.**
+**In costruzione: MoCA, TMT, Stroop, FCSRT-16, RAVLT e Matrici attentive non verificati, più un test fittizio. Non usare in clinica.**
 
 | Cartella | Contenuto |
 |---|---|

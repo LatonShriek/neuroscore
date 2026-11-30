@@ -12,4 +12,6 @@ const formule = {
   dr: (g, d) => g + 0.043 * (Math.floor(d.eta) - 56.355) - 0.212 * scol(d),
   o: (g, d) => g - 0.298 * eta(d),
 };
-scheda.misure.forEach((m) => { m.formula = formule[m.id]; });
+// Fuori dal campione normativo (18-99 anni, scolarità 1-30): N/D.
+const coperto = (d) => Math.floor(d.eta) >= 18 && Math.floor(d.eta) <= 99 && d.scol >= 1 && d.scol <= 30;
+scheda.misure.forEach((m) => { m.formula = (g, d) => (coperto(d) ? formule[m.id](g, d) : NaN); });

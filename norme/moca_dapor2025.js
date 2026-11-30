@@ -2,10 +2,10 @@
 (function (NS) {
 const scheda = {
  "id": "moca",
- "nome": "MoCA",
+ "nome": "MoCA 8.1",
  "autori": "Dapor et al., 2025",
  "dominio": "Screening cognitivo",
- "fonte": "Dapor et al., 2025: tabella 4 (equazioni di correzione) e tabella 5 (punteggi equivalenti)",
+ "fonte": "Dapor et al., Neurol Sci 2025, vol. 46, 2581-2589: tabella 4 e tabella 5, versione corretta (Neurol Sci 2026, vol. 47, 648). Campione: 18-99 anni, scolarità 1-30",
  "stato": "non verificato",
  "misure": [
   {
@@ -103,6 +103,7 @@ const scheda = {
    "trasformazione": "formula",
    "decimali": 3,
    "min": 0,
+   "max": 15,
    "richiede": [
     "eta",
     "scol",
@@ -192,6 +193,7 @@ const scheda = {
    "trasformazione": "formula",
    "decimali": 3,
    "min": 0,
+   "max": 4,
    "richiede": [
     "eta",
     "scol"
@@ -280,6 +282,7 @@ const scheda = {
    "trasformazione": "formula",
    "decimali": 3,
    "min": 0,
+   "max": 6,
    "richiede": [
     "eta",
     "scol",
@@ -369,6 +372,7 @@ const scheda = {
    "trasformazione": "formula",
    "decimali": 3,
    "min": 0,
+   "max": 5,
    "richiede": [
     "eta",
     "scol"
@@ -457,6 +461,7 @@ const scheda = {
    "trasformazione": "formula",
    "decimali": 3,
    "min": 0,
+   "max": 4,
    "richiede": [
     "eta",
     "scol"
@@ -545,6 +550,7 @@ const scheda = {
    "trasformazione": "formula",
    "decimali": 3,
    "min": 0,
+   "max": 5,
    "richiede": [
     "eta",
     "scol"
@@ -633,6 +639,7 @@ const scheda = {
    "trasformazione": "formula",
    "decimali": 3,
    "min": 0,
+   "max": 6,
    "richiede": [
     "eta"
    ],
@@ -730,6 +737,8 @@ const formule = {
   dr: (g, d) => g + 0.043 * (Math.floor(d.eta) - 56.355) - 0.212 * scol(d),
   o: (g, d) => g - 0.298 * eta(d),
 };
-scheda.misure.forEach((m) => { m.formula = formule[m.id]; });
+// Fuori dal campione normativo (18-99 anni, scolarità 1-30): N/D.
+const coperto = (d) => Math.floor(d.eta) >= 18 && Math.floor(d.eta) <= 99 && d.scol >= 1 && d.scol <= 30;
+scheda.misure.forEach((m) => { m.formula = (g, d) => (coperto(d) ? formule[m.id](g, d) : NaN); });
 NS.core.registro.registra(scheda);
 })(globalThis.NS);

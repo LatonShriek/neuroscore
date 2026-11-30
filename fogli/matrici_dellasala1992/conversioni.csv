@@ -1,0 +1,6 @@
+misura;tipo;sesso;eta_min;eta_max;scol_min;scol_max;op1;val1;op2;val2;risultato;interpretazione;livello
+tot;ES;*;*;*;*;*;<=;23,9;;;0;Deficit;alterato
+tot;ES;*;*;*;*;*;>=;24,0;<=;29,8;1;Ai limiti della norma;limite
+tot;ES;*;*;*;*;*;>=;29,9;<=;36,2;2;Nella norma medio-bassa;norma
+tot;ES;*;*;*;*;*;>=;36,3;<=;40,4;3;Nella norma;norma
+tot;ES;*;*;*;*;*;>=;40,5;;;4;Nella norma;norma

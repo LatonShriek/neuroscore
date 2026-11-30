@@ -1,8 +1,8 @@
 id;nome;trasformazione;decimali;min;max;richiede;verso
 t1;T1 (s);additiva;2;0;;"eta,scol";
-e2;E2 (errori);additiva;2;0;;"eta,scol";
+e2;E2 (errori) - ES sospeso;additiva;2;0;50;"eta,scol";
 t2;T2 (s);additiva;2;0;;"eta,scol";
-e3;E3 (errori);additiva;2;0;;"eta,scol";
+e3;E3 (errori) - ES sospeso;additiva;2;0;50;"eta,scol";
 t3;T3 (s);additiva;2;0;;"eta,scol";
 e4;E4 (errori);additiva;2;0;;"eta,scol";
 t4;T4 (s);additiva;2;0;;"eta,scol";

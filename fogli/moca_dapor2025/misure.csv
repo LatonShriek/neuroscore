@@ -1,9 +1,9 @@
 id;nome;trasformazione;decimali;min;max;richiede;verso
 tot;Punteggio totale;formula;3;0;30;"eta,scol";
-mis;MIS;formula;3;0;;"eta,scol,sesso";
-v;Visuospaziale (V);formula;3;0;;"eta,scol";
-a;Attenzione (A);formula;3;0;;"eta,scol,sesso";
-l;Linguaggio (L);formula;3;0;;"eta,scol";
-e;Esecutivo (E);formula;3;0;;"eta,scol";
-dr;Richiamo differito (DR);formula;3;0;;"eta,scol";
-o;Orientamento (O);formula;3;0;;"eta";
+mis;MIS;formula;3;0;15;"eta,scol,sesso";
+v;Visuospaziale (V);formula;3;0;4;"eta,scol";
+a;Attenzione (A);formula;3;0;6;"eta,scol,sesso";
+l;Linguaggio (L);formula;3;0;5;"eta,scol";
+e;Esecutivo (E);formula;3;0;4;"eta,scol";
+dr;Richiamo differito (DR);formula;3;0;5;"eta,scol";
+o;Orientamento (O);formula;3;0;6;"eta";

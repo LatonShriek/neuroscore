@@ -533,10 +533,11 @@ const scheda = {
   },
   {
    "id": "e2",
-   "nome": "E2 (errori)",
+   "nome": "E2 (errori) - ES sospeso",
    "trasformazione": "additiva",
    "decimali": 2,
    "min": 0,
+   "max": 50,
    "richiede": [
     "eta",
     "scol"
@@ -655,83 +656,7 @@ const scheda = {
      "correzione": -19.17
     }
    ],
-   "conversioni": [
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": ">",
-     "val1": 6.08,
-     "op2": "",
-     "val2": null,
-     "risultato": "0",
-     "interpretazione": "Deficit",
-     "livello": "alterato"
-    },
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": ">",
-     "val1": 4.27,
-     "op2": "<=",
-     "val2": 6.08,
-     "risultato": "1",
-     "interpretazione": "Ai limiti della norma",
-     "livello": "limite"
-    },
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": ">",
-     "val1": 2.3,
-     "op2": "<=",
-     "val2": 4.27,
-     "risultato": "2",
-     "interpretazione": "Nella norma medio-bassa",
-     "livello": "norma"
-    },
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": ">",
-     "val1": 0.16,
-     "op2": "<=",
-     "val2": 2.3,
-     "risultato": "3",
-     "interpretazione": "Nella norma",
-     "livello": "norma"
-    },
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": "<=",
-     "val1": 0.16,
-     "op2": "",
-     "val2": null,
-     "risultato": "4",
-     "interpretazione": "Nella norma",
-     "livello": "norma"
-    }
-   ]
+   "conversioni": []
   },
   {
    "id": "t2",
@@ -1273,10 +1198,11 @@ const scheda = {
   },
   {
    "id": "e3",
-   "nome": "E3 (errori)",
+   "nome": "E3 (errori) - ES sospeso",
    "trasformazione": "additiva",
    "decimali": 2,
    "min": 0,
+   "max": 50,
    "richiede": [
     "eta",
     "scol"
@@ -1395,83 +1321,7 @@ const scheda = {
      "correzione": -0.6
     }
    ],
-   "conversioni": [
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": ">",
-     "val1": 1.78,
-     "op2": "",
-     "val2": null,
-     "risultato": "0",
-     "interpretazione": "Deficit",
-     "livello": "alterato"
-    },
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": ">",
-     "val1": 0.17,
-     "op2": "<=",
-     "val2": 1.78,
-     "risultato": "1",
-     "interpretazione": "Ai limiti della norma",
-     "livello": "limite"
-    },
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": ">",
-     "val1": 0.1,
-     "op2": "<=",
-     "val2": 0.17,
-     "risultato": "2",
-     "interpretazione": "Nella norma medio-bassa",
-     "livello": "norma"
-    },
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": ">",
-     "val1": 0.03,
-     "op2": "<=",
-     "val2": 0.1,
-     "risultato": "3",
-     "interpretazione": "Nella norma",
-     "livello": "norma"
-    },
-    {
-     "tipo": "ES",
-     "sesso": "*",
-     "eta_min": "*",
-     "eta_max": "*",
-     "scol_min": "*",
-     "scol_max": "*",
-     "op1": "<=",
-     "val1": 0.03,
-     "op2": "",
-     "val2": null,
-     "risultato": "4",
-     "interpretazione": "Nella norma",
-     "livello": "norma"
-    }
-   ]
+   "conversioni": []
   },
   {
    "id": "t3",

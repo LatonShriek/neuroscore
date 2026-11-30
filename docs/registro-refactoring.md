@@ -27,11 +27,17 @@ Differenza rispetto al modello: non c'è una baseline dei risultati vecchi, perc
 3. Stroop: nelle griglie con scolarità la differenza tra due righe è costante entro 0,01 su tutte le età.
 4. Seconda lettura con OCR solo parziale (immagini a bassa risoluzione): non sostituisce il controllo di Rodrigo.
 
+5. Ricerca delle fonti originali: trovata la correzione 2026 alla tabella 5 del MoCA (valori già giusti);
+   aggiunti massimi e limiti del campione MoCA; sospesi gli ES di E2/E3 dello Stroop; inserite le Matrici
+   (solo punti stampati). Controlli: 148 superati.
+
 ## Cosa è andato storto
 | Fatto | Regola |
 |---|---|
 | "Carica su GitHub" inteso prima come zip, poi come ramo separato | Dire subito dove finirà il lavoro (quale ramo, cosa si vede nella pagina principale) e chiedere se non è chiaro |
 | Uno script di modifica si è fermato a metà | Ripristinare i file toccati e rieseguire per intero |
+
+Regola aggiunta: prima di dichiarare pronto un test, cercare correzioni pubblicate all'articolo.
 
 ## Checklist per ogni passo
 - [ ] Stato reale del repository verificato.

@@ -37,9 +37,9 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 - Scolarità non intera che cade tra due fasce: N/D.
 
 ## Stato attuale (30/11/2026)
-- Inseriti dai fogli, tutti **non verificati**: MoCA, TMT, Stroop, FCSRT-16, RAVLT. Resta il test fittizio. **Non pronto per l'uso clinico.**
-- Matrici attentive: non inserite, serve la decisione di Rodrigo su età e scolarità tra le colonne stampate.
-- Stroop E2 ed E3: con 0 errori i giovani risultano ES 0 o 1. Da decidere (docs/anomalie.md).
+- Inseriti dai fogli, tutti **non verificati**: MoCA, TMT, Stroop, FCSRT-16, RAVLT, Matrici attentive. Resta il test fittizio. **Non pronto per l'uso clinico.**
+- Matrici attentive: calcolo solo per età e scolarità stampate; il resto N/D. Da decidere.
+- Stroop E2 ed E3: ES sospesi (docs/anomalie.md). Da confermare.
 - `vecchia-app`: copia della vecchia app. Punteggi da ricontrollare a mano.
 - Da provare: incollaggio di elenco e tabella nel programma dei referti; uso sul PC di lavoro.
 - Ordine: contenitore funzionante, poi test, poi grafica.

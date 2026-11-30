@@ -1,0 +1,8 @@
+caso;eta;scol;sesso;misura;grezzo;atteso_corretto;tipo;atteso_risultato
+M 45a scol 8;45;8;M;tot;40;35;ES;2
+F 75a scol 5;75;5;F;tot;30;35,3;ES;2
+Cella stampata 90 letta 9,00;95;5;M;tot;30;39;ES;3
+Soglia ES4;55;8;F;tot;41,5;40,5;ES;4
+Età tra due righe;50;8;M;tot;40;N/D;;
+Scolarità tra due colonne;45;10;M;tot;40;N/D;;
+Senza sesso;45;8;;tot;40;N/D;;

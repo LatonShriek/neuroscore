@@ -1,0 +1,2 @@
+id;nome;trasformazione;decimali;min;max;richiede;verso
+tot;Punteggio totale;additiva;1;0;;"eta,scol,sesso";
