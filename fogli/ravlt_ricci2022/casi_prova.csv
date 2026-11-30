@@ -1,0 +1,24 @@
+caso;eta;scol;sesso;misura;grezzo;atteso_corretto;tipo;atteso_risultato
+Totale I-V;45;10;F;tot;6|8|10|11|12;47,05;ES;3
+Lista B;45;10;F;b;5;5,1;ES;3
+A dopo B;45;10;F;ab;9;9,03;ES;2
+Differito 15 min;45;10;F;dr15;10;10;ES;3
+Corretti 15 min;45;10;F;h15;14;14,03;ES;3
+FP 15 min;45;10;F;fp15;1;1;ES;3
+Differito 1 sett;45;10;F;dr1w;7;7,14;ES;3
+Corretti 1 sett;45;10;F;h1w;12;12,04;ES;2
+FP 1 sett;45;10;F;fp1w;3;3,13;ES;3
+LOT;45;10;F;lot;tot=6|8|10|11|12;17,16;ES;3
+PI;45;10;F;pi;tot=6|8|10|11|12&b=5;83,33;ES;3
+RI;45;10;F;ri;tot=6|8|10|11|12&ab=9;75,58;ES;2
+MEI 15;45;10;F;mei15;tot=6|8|10|11|12&dr15=10&h15=14&fp15=1;1,97;ES;3
+MEI 1 sett;45;10;F;mei1w;tot=6|8|10|11|12&dr1w=7&h1w=12&fp1w=3;1,45;ES;1
+Rapporto 15;45;10;F;hfp15;h15=14&fp15=1;0,91;ES;3
+Rapporto 1 sett;45;10;F;hfp1w;h1w=12&fp1w=3;0,7;ES;2
+ALF richiamo;45;10;F;alfr;dr15=10&dr1w=7;30;ES;3
+ALF corretti-FP;45;10;F;alfh;h15=14&fp15=1&h1w=12&fp1w=3;20;ES;3
+Cella non stampata F 20-30 scol 8;25;8;F;tot;40;N/D;;
+Valore stampato anomalo M 75 scol 16;75;16;M;dr15;10;10,59;ES;3
+LOT con solo il totale;45;10;F;tot;47;47,05;ES;3
+Scolarità 4;45;4;F;b;5;N/D;;
+Età 19;19;10;F;b;5;N/D;;

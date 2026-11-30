@@ -1,0 +1,19 @@
+caso;eta;scol;sesso;misura;grezzo;atteso_corretto;tipo;atteso_risultato
+IFR 75a scol 8;75;8;;ifr;20;25,73;ES;1
+IFR riferimento 55a scol 13;55;13;;ifr;21;21;ES;0
+DFR 75a scol 8;75;8;;dfr;8;10,01;ES;2
+IFR riga 17 usata da 14 anni;25;14;;ifr;30;23,28;ES;1
+ITR 14 mancanti;75;8;;itr;34;34;ES;0
+ITR 13 mancanti;75;8;;itr;35;35;ES;1–3
+ITR perfetto;75;8;;itr;48;48;ES;4
+ITR 1 mancante, regola generale;75;8;;itr;47;47;ES;1–3
+ITR 1 mancante, eccezione scol 5 oltre 70;75;5;;itr;47;47;ES;4
+ITR 1 mancante, eccezione scol 8 oltre 80;81;8;;itr;47;47;ES;4
+DTR 2 mancanti 25a scol 17;25;17;;dtr;14;14;ES;0
+DTR 1 mancante 25a scol 17;25;17;;dtr;15;15;ES;1–3
+ISC;;;;isc;ifr=30&itr=46;0,89;cut-off;sopra cut-off 0,61
+ISC con IFR 48;;;;isc;ifr=48&itr=48;N/D;;
+Riconoscimento 70a 3 errori;70;8;;rp;3;3;cut-off;oltre cut-off 2
+Riconoscimento 65a 2 errori;65;8;;rp;2;2;cut-off;entro cut-off 2
+Scolarità 2;70;2;;ifr;20;N/D;;
+Età 91;91;8;;ifr;20;N/D;;

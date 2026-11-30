@@ -1,0 +1,14 @@
+caso;eta;scol;sesso;misura;grezzo;atteso_corretto;tipo;atteso_risultato
+TOT 70a scol 8;70;8;;tot;24;26,201;ES;4
+TOT 45a scol 17;45;17;;tot;20;17,611;ES;0
+MIS femmina;70;8;F;mis;8;8,327;ES;2
+MIS maschio;70;8;M;mis;8;9,701;ES;2
+A femmina;70;8;F;a;5;5,565;ES;4
+A maschio;70;8;M;a;5;5,169;ES;3
+V;70;8;;v;3;3,285;ES;4
+L;70;8;;l;4;4,301;ES;3
+E;70;8;;e;2;2,666;ES;4
+DR;70;8;;dr;2;2,751;ES;3
+O;70;8;;o;6;6,062;ES;4
+MIS senza sesso;70;8;;mis;8;N/D;;
+Età 100;100;8;;tot;20;N/D;;

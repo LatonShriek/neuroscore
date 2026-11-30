@@ -1,0 +1,12 @@
+caso;eta;scol;sesso;misura;grezzo;atteso_corretto;tipo;atteso_risultato
+T1 50a scol 8;50;8;;t1;20;18,88;ES;4
+T1 fascia ES1 vuota: sopra 32,85 è ES0;45;4;;t1;38;33,56;ES;0
+T1 sotto 32,85 è ES2;45;4;;t1;37;32,56;ES;2
+T4 72a scol 13;72;13;;t4;90;75,11;ES;1
+T4 ultima cella;90;19;;t4;120;87,24;ES;0
+E3 senza scolarità;85;3;;e3;1;0,4;ES;1
+T3-T1;62;5;;t3t1;t1=15&t3=30;12,74;ES;1
+E4-E2;20;0;;e4e2;e2=2&e4=3;0,45;ES;4
+T4-T3 negativa possibile;24;19;;t4t3;t3=30&t4=25;12,2;ES;4
+Scolarità 20;50;20;;t1;20;N/D;;
+Età 91;91;8;;t4;60;N/D;;

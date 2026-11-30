@@ -27,7 +27,7 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 - [x] 1b. Funzioni di base della vecchia scheda: NE nel referto, report automatico, Cancella tutto, contatore, ricerca e filtri, formato degli output, derivate dai corretti, soglie da formula
 - [x] 1c. Punteggi per singola prova (pulsanti, menu, pesi, regole di arresto), totali, azzera test
 - [x] 2. Struttura approvata (i modelli di output restano provvisori)
-- [ ] 3. Primo test reale (pilota), poi un secondo più complesso
+- [x] 3. Primo test reale (pilota), poi un secondo più complesso (inseriti, da verificare)
 - [ ] 4. Altri test, a piccoli lotti
 - [ ] 5. Rimozione del test fittizio, controllo sul PC di lavoro, pubblicazione
 
@@ -36,16 +36,13 @@ Deve aprirsi con un doppio clic su `index.html`, senza installazioni: **script c
 - Arrotondamento: metà lontano da zero, ai decimali dichiarati per misura, prima delle conversioni.
 - Scolarità non intera che cade tra due fasce: N/D.
 
-## Stato attuale (29/11/2026)
-- `main`: nuovo contenitore con il TMT (Siciliano 2018, **non verificato**) e il test fittizio. **Non pronto per l'uso clinico.**
-- `vecchia-app`: copia della vecchia app (ultimo commit del 26/05/2026). Punteggi da ricontrollare a mano.
-- `rifattorizzazione`: ramo di passaggio, superato da `main`.
-- Le ricostruzioni di ottobre 2026 non sono in questi rami: i test si reinseriscono dalle fonti.
-- Pagine dei singoli test: esaminate per campi e comandi, e alcune nel codice; ogni test va ricontrollato quando lo si inserisce.
-- Non riprodotti: tavole normative a schermo, stimoli e istruzioni delle vecchie pagine.
+## Stato attuale (30/11/2026)
+- Inseriti dai fogli, tutti **non verificati**: MoCA, TMT, Stroop, FCSRT-16, RAVLT. Resta il test fittizio. **Non pronto per l'uso clinico.**
+- Matrici attentive: non inserite, serve la decisione di Rodrigo su età e scolarità tra le colonne stampate.
+- Stroop E2 ed E3: con 0 errori i giovani risultano ES 0 o 1. Da decidere (docs/anomalie.md).
+- `vecchia-app`: copia della vecchia app. Punteggi da ricontrollare a mano.
 - Da provare: incollaggio di elenco e tabella nel programma dei referti; uso sul PC di lavoro.
-- Non controllato: cosa mostra GitHub Pages.
 - Ordine: contenitore funzionante, poi test, poi grafica.
 
 ## Prossimo passo
-Prova del contenitore e verifica del TMT da parte di Rodrigo (casi calcolati a mano, decimali, asterischi, etichette).
+Risposte alle questioni aperte, controllo dei test da parte di Rodrigo, prova di produzione.

@@ -1,0 +1,91 @@
+misura;tipo;sesso;eta_min;eta_max;scol_min;scol_max;op1;val1;op2;val2;risultato;interpretazione;livello
+tot;ES;*;*;*;*;*;<;35,18;;;0;Deficit;alterato
+tot;ES;*;*;*;*;*;>=;35,18;<;40,17;1;Ai limiti della norma;limite
+tot;ES;*;*;*;*;*;>=;40,17;<;45,15;2;Nella norma medio-bassa;norma
+tot;ES;*;*;*;*;*;>=;45,15;<;50,13;3;Nella norma;norma
+tot;ES;*;*;*;*;*;>=;50,13;;;4;Nella norma;norma
+b;ES;*;*;*;*;*;<;2,16;;;0;Deficit;alterato
+b;ES;*;*;*;*;*;>=;2,16;<;3,24;1;Ai limiti della norma;limite
+b;ES;*;*;*;*;*;>=;3,24;<;4,32;2;Nella norma medio-bassa;norma
+b;ES;*;*;*;*;*;>=;4,32;<;5,40;3;Nella norma;norma
+b;ES;*;*;*;*;*;>=;5,40;;;4;Nella norma;norma
+ab;ES;*;*;*;*;*;<;5,45;;;0;Deficit;alterato
+ab;ES;*;*;*;*;*;>=;5,45;<;7,27;1;Ai limiti della norma;limite
+ab;ES;*;*;*;*;*;>=;7,27;<;9,10;2;Nella norma medio-bassa;norma
+ab;ES;*;*;*;*;*;>=;9,10;<;10,90;3;Nella norma;norma
+ab;ES;*;*;*;*;*;>=;10,90;;;4;Nella norma;norma
+dr15;ES;*;*;*;*;*;<;6,44;;;0;Deficit;alterato
+dr15;ES;*;*;*;*;*;>=;6,44;<;7,97;1;Ai limiti della norma;limite
+dr15;ES;*;*;*;*;*;>=;7,97;<;9,49;2;Nella norma medio-bassa;norma
+dr15;ES;*;*;*;*;*;>=;9,49;<;11,01;3;Nella norma;norma
+dr15;ES;*;*;*;*;*;>=;11,01;;;4;Nella norma;norma
+h15;ES;*;*;*;*;*;<;12,11;;;0;Deficit;alterato
+h15;ES;*;*;*;*;*;>=;12,11;<;12,82;1;Ai limiti della norma;limite
+h15;ES;*;*;*;*;*;>=;12,82;<;13,53;2;Nella norma medio-bassa;norma
+h15;ES;*;*;*;*;*;>=;13,53;<;14,24;3;Nella norma;norma
+h15;ES;*;*;*;*;*;>=;14,24;;;4;Nella norma;norma
+fp15;ES;*;*;*;*;*;>;2,77;;;0;Deficit;alterato
+fp15;ES;*;*;*;*;*;>;2,03;<=;2,77;1;Ai limiti della norma;limite
+fp15;ES;*;*;*;*;*;>;1,31;<=;2,03;2;Nella norma medio-bassa;norma
+fp15;ES;*;*;*;*;*;>;0,60;<=;1,31;3;Nella norma;norma
+fp15;ES;*;*;*;*;*;<=;0,60;;;4;Nella norma;norma
+dr1w;ES;*;*;*;*;*;<;3,05;;;0;Deficit;alterato
+dr1w;ES;*;*;*;*;*;>=;3,05;<;4,82;1;Ai limiti della norma;limite
+dr1w;ES;*;*;*;*;*;>=;4,82;<;6,57;2;Nella norma medio-bassa;norma
+dr1w;ES;*;*;*;*;*;>=;6,57;<;8,32;3;Nella norma;norma
+dr1w;ES;*;*;*;*;*;>=;8,32;;;4;Nella norma;norma
+h1w;ES;*;*;*;*;*;<;10,56;;;0;Deficit;alterato
+h1w;ES;*;*;*;*;*;>=;10,56;<;11,58;1;Ai limiti della norma;limite
+h1w;ES;*;*;*;*;*;>=;11,58;<;12,57;2;Nella norma medio-bassa;norma
+h1w;ES;*;*;*;*;*;>=;12,57;<;13,56;3;Nella norma;norma
+h1w;ES;*;*;*;*;*;>=;13,56;;;4;Nella norma;norma
+fp1w;ES;*;*;*;*;*;>;7,11;;;0;Deficit;alterato
+fp1w;ES;*;*;*;*;*;>;5,56;<=;7,11;1;Ai limiti della norma;limite
+fp1w;ES;*;*;*;*;*;>;4,01;<=;5,56;2;Nella norma medio-bassa;norma
+fp1w;ES;*;*;*;*;*;>;2,46;<=;4,01;3;Nella norma;norma
+fp1w;ES;*;*;*;*;*;<=;2,46;;;4;Nella norma;norma
+lot;ES;*;*;*;*;*;<;5,76;;;0;Deficit;alterato
+lot;ES;*;*;*;*;*;>=;5,76;<;9,82;1;Ai limiti della norma;limite
+lot;ES;*;*;*;*;*;>=;9,82;<;13,88;2;Nella norma medio-bassa;norma
+lot;ES;*;*;*;*;*;>=;13,88;<;17,93;3;Nella norma;norma
+lot;ES;*;*;*;*;*;>=;17,93;;;4;Nella norma;norma
+pi;ES;*;*;*;*;*;<;24,00;;;0;Deficit;alterato
+pi;ES;*;*;*;*;*;>=;24,00;<;45,51;1;Ai limiti della norma;limite
+pi;ES;*;*;*;*;*;>=;45,51;<;66,99;2;Nella norma medio-bassa;norma
+pi;ES;*;*;*;*;*;>=;66,99;<;88,47;3;Nella norma;norma
+pi;ES;*;*;*;*;*;>=;88,47;;;4;Nella norma;norma
+ri;ES;*;*;*;*;*;<;61,82;;;0;Deficit;alterato
+ri;ES;*;*;*;*;*;>=;61,82;<;70,44;1;Ai limiti della norma;limite
+ri;ES;*;*;*;*;*;>=;70,44;<;79,04;2;Nella norma medio-bassa;norma
+ri;ES;*;*;*;*;*;>=;79,04;<;87,64;3;Nella norma;norma
+ri;ES;*;*;*;*;*;>=;87,64;;;4;Nella norma;norma
+mei15;ES;*;*;*;*;*;<;1,38;;;0;Deficit;alterato
+mei15;ES;*;*;*;*;*;>=;1,38;<;1,59;1;Ai limiti della norma;limite
+mei15;ES;*;*;*;*;*;>=;1,59;<;1,79;2;Nella norma medio-bassa;norma
+mei15;ES;*;*;*;*;*;>=;1,79;<;2,00;3;Nella norma;norma
+mei15;ES;*;*;*;*;*;>=;2,00;;;4;Nella norma;norma
+mei1w;ES;*;*;*;*;*;<;0,98;;;0;Deficit;alterato
+mei1w;ES;*;*;*;*;*;>=;0,98;<;1,48;1;Ai limiti della norma;limite
+mei1w;ES;*;*;*;*;*;>=;1,48;<;1,53;2;Nella norma medio-bassa;norma
+mei1w;ES;*;*;*;*;*;>=;1,53;<;1,58;3;Nella norma;norma
+mei1w;ES;*;*;*;*;*;>=;1,58;;;4;Nella norma;norma
+hfp15;ES;*;*;*;*;*;<;0,72;;;0;Deficit;alterato
+hfp15;ES;*;*;*;*;*;>=;0,72;<;0,79;1;Ai limiti della norma;limite
+hfp15;ES;*;*;*;*;*;>=;0,79;<;0,85;2;Nella norma medio-bassa;norma
+hfp15;ES;*;*;*;*;*;>=;0,85;<;0,92;3;Nella norma;norma
+hfp15;ES;*;*;*;*;*;>=;0,92;;;4;Nella norma;norma
+hfp1w;ES;*;*;*;*;*;<;0,52;;;0;Deficit;alterato
+hfp1w;ES;*;*;*;*;*;>=;0,52;<;0,63;1;Ai limiti della norma;limite
+hfp1w;ES;*;*;*;*;*;>=;0,63;<;0,72;2;Nella norma medio-bassa;norma
+hfp1w;ES;*;*;*;*;*;>=;0,72;<;0,82;3;Nella norma;norma
+hfp1w;ES;*;*;*;*;*;>=;0,82;;;4;Nella norma;norma
+alfr;ES;*;*;*;*;*;>;57,40;;;0;Deficit;alterato
+alfr;ES;*;*;*;*;*;>;46,32;<=;57,40;1;Ai limiti della norma;limite
+alfr;ES;*;*;*;*;*;>;35,04;<=;46,32;2;Nella norma medio-bassa;norma
+alfr;ES;*;*;*;*;*;>;24,00;<=;35,04;3;Nella norma;norma
+alfr;ES;*;*;*;*;*;<=;24,00;;;4;Nella norma;norma
+alfh;ES;*;*;*;*;*;>;40;;;0;Deficit;alterato
+alfh;ES;*;*;*;*;*;>;30;<=;40;1;Ai limiti della norma;limite
+alfh;ES;*;*;*;*;*;>;20;<=;30;2;Nella norma medio-bassa;norma
+alfh;ES;*;*;*;*;*;>;11;<=;20;3;Nella norma;norma
+alfh;ES;*;*;*;*;*;<=;11;;;4;Nella norma;norma

@@ -21,6 +21,12 @@ Differenza rispetto al modello: non c'è una baseline dei risultati vecchi, perc
    incomplete ne falliscono 3; prova in Chromium con dati fittizi senza errori JavaScript.
 5. TMT inserito dai fogli, come primo test reale, non verificato.
 
+## Passi (30/11/2026)
+1. Motore: gli indici possono usare una singola prova (`misura#prova`), solo con tutte le prove valide; un dato di partenza non valido blocca l'indice (prima un grezzo fuori intervallo poteva entrare in una derivata).
+2. Inseriti MoCA, Stroop, FCSRT-16, RAVLT. Controlli: 132 superati; alterando un valore per test, almeno un controllo fallisce.
+3. Stroop: nelle griglie con scolarità la differenza tra due righe è costante entro 0,01 su tutte le età.
+4. Seconda lettura con OCR solo parziale (immagini a bassa risoluzione): non sostituisce il controllo di Rodrigo.
+
 ## Cosa è andato storto
 | Fatto | Regola |
 |---|---|

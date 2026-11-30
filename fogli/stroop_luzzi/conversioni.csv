@@ -1,0 +1,60 @@
+misura;tipo;sesso;eta_min;eta_max;scol_min;scol_max;op1;val1;op2;val2;risultato;interpretazione;livello
+t1;ES;*;*;*;*;*;>;32,85;;;0;Deficit;alterato
+t1;ES;*;*;*;*;*;>;27,18;<=;32,85;2;Nella norma medio-bassa;norma
+t1;ES;*;*;*;*;*;>;25,05;<=;27,18;3;Nella norma;norma
+t1;ES;*;*;*;*;*;<=;25,05;;;4;Nella norma;norma
+e2;ES;*;*;*;*;*;>;6,08;;;0;Deficit;alterato
+e2;ES;*;*;*;*;*;>;4,27;<=;6,08;1;Ai limiti della norma;limite
+e2;ES;*;*;*;*;*;>;2,30;<=;4,27;2;Nella norma medio-bassa;norma
+e2;ES;*;*;*;*;*;>;0,16;<=;2,30;3;Nella norma;norma
+e2;ES;*;*;*;*;*;<=;0,16;;;4;Nella norma;norma
+t2;ES;*;*;*;*;*;>;44,98;;;0;Deficit;alterato
+t2;ES;*;*;*;*;*;>;33,30;<=;44,98;1;Ai limiti della norma;limite
+t2;ES;*;*;*;*;*;>;30,32;<=;33,30;2;Nella norma medio-bassa;norma
+t2;ES;*;*;*;*;*;>;27,94;<=;30,32;3;Nella norma;norma
+t2;ES;*;*;*;*;*;<=;27,94;;;4;Nella norma;norma
+e3;ES;*;*;*;*;*;>;1,78;;;0;Deficit;alterato
+e3;ES;*;*;*;*;*;>;0,17;<=;1,78;1;Ai limiti della norma;limite
+e3;ES;*;*;*;*;*;>;0,10;<=;0,17;2;Nella norma medio-bassa;norma
+e3;ES;*;*;*;*;*;>;0,03;<=;0,10;3;Nella norma;norma
+e3;ES;*;*;*;*;*;<=;0,03;;;4;Nella norma;norma
+t3;ES;*;*;*;*;*;>;48,03;;;0;Deficit;alterato
+t3;ES;*;*;*;*;*;>;31,74;<=;48,03;1;Ai limiti della norma;limite
+t3;ES;*;*;*;*;*;>;28,54;<=;31,74;2;Nella norma medio-bassa;norma
+t3;ES;*;*;*;*;*;>;25,76;<=;28,54;3;Nella norma;norma
+t3;ES;*;*;*;*;*;<=;25,76;;;4;Nella norma;norma
+e4;ES;*;*;*;*;*;>;6,73;;;0;Deficit;alterato
+e4;ES;*;*;*;*;*;>;3,28;<=;6,73;1;Ai limiti della norma;limite
+e4;ES;*;*;*;*;*;>;1,73;<=;3,28;2;Nella norma medio-bassa;norma
+e4;ES;*;*;*;*;*;>;1,07;<=;1,73;3;Nella norma;norma
+e4;ES;*;*;*;*;*;<=;1,07;;;4;Nella norma;norma
+t4;ES;*;*;*;*;*;>;86,20;;;0;Deficit;alterato
+t4;ES;*;*;*;*;*;>;67,64;<=;86,20;1;Ai limiti della norma;limite
+t4;ES;*;*;*;*;*;>;59,92;<=;67,64;2;Nella norma medio-bassa;norma
+t4;ES;*;*;*;*;*;>;55,13;<=;59,92;3;Nella norma;norma
+t4;ES;*;*;*;*;*;<=;55,13;;;4;Nella norma;norma
+t4t3;ES;*;*;*;*;*;>;57,05;;;0;Deficit;alterato
+t4t3;ES;*;*;*;*;*;>;42,02;<=;57,05;1;Ai limiti della norma;limite
+t4t3;ES;*;*;*;*;*;>;35,34;<=;42,02;2;Nella norma medio-bassa;norma
+t4t3;ES;*;*;*;*;*;>;30,21;<=;35,34;3;Nella norma;norma
+t4t3;ES;*;*;*;*;*;<=;30,21;;;4;Nella norma;norma
+e4e3;ES;*;*;*;*;*;>;6,46;;;0;Deficit;alterato
+e4e3;ES;*;*;*;*;*;>;3,22;<=;6,46;1;Ai limiti della norma;limite
+e4e3;ES;*;*;*;*;*;>;1,57;<=;3,22;2;Nella norma medio-bassa;norma
+e4e3;ES;*;*;*;*;*;>;0,82;<=;1,57;3;Nella norma;norma
+e4e3;ES;*;*;*;*;*;<=;0,82;;;4;Nella norma;norma
+t4t2;ES;*;*;*;*;*;>;54,50;;;0;Deficit;alterato
+t4t2;ES;*;*;*;*;*;>;38,96;<=;54,50;1;Ai limiti della norma;limite
+t4t2;ES;*;*;*;*;*;>;33,26;<=;38,96;2;Nella norma medio-bassa;norma
+t4t2;ES;*;*;*;*;*;>;28,36;<=;33,26;3;Nella norma;norma
+t4t2;ES;*;*;*;*;*;<=;28,36;;;4;Nella norma;norma
+e4e2;ES;*;*;*;*;*;>;6,70;;;0;Deficit;alterato
+e4e2;ES;*;*;*;*;*;>;3,18;<=;6,70;1;Ai limiti della norma;limite
+e4e2;ES;*;*;*;*;*;>;1,70;<=;3,18;2;Nella norma medio-bassa;norma
+e4e2;ES;*;*;*;*;*;>;1,07;<=;1,70;3;Nella norma;norma
+e4e2;ES;*;*;*;*;*;<=;1,07;;;4;Nella norma;norma
+t3t1;ES;*;*;*;*;*;>;17,87;;;0;Deficit;alterato
+t3t1;ES;*;*;*;*;*;>;5,16;<=;17,87;1;Ai limiti della norma;limite
+t3t1;ES;*;*;*;*;*;>;3,52;<=;5,16;2;Nella norma medio-bassa;norma
+t3t1;ES;*;*;*;*;*;>;2,18;<=;3,52;3;Nella norma;norma
+t3t1;ES;*;*;*;*;*;<=;2,18;;;4;Nella norma;norma

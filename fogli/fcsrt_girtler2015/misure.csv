@@ -1,0 +1,7 @@
+id;nome;trasformazione;decimali;min;max;richiede;verso
+ifr;Richiamo libero immediato (IFR);additiva;2;0;48;"eta,scol";
+itr;Richiamo totale immediato (ITR);nessuna;nessuno;0;48;"eta,scol";
+dfr;Richiamo libero differito (DFR);additiva;2;0;16;"eta,scol";
+dtr;Richiamo totale differito (DTR);nessuna;nessuno;0;16;"eta,scol";
+isc;Indice di sensibilità al cue (ISC);nessuna;2;0;1;;
+rp;Errori al riconoscimento;nessuna;nessuno;0;16;eta;

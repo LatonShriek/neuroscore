@@ -1,0 +1,41 @@
+misura;tipo;sesso;eta_min;eta_max;scol_min;scol_max;op1;val1;op2;val2;risultato;interpretazione;livello
+tot;ES;*;*;*;*;*;<=;17,947;;;0;Deficit;alterato
+tot;ES;*;*;*;*;*;>=;17,948;<=;20,640;1;Ai limiti della norma;limite
+tot;ES;*;*;*;*;*;>=;20,641;<=;22,348;2;Nella norma medio-bassa;norma
+tot;ES;*;*;*;*;*;>=;22,349;<=;24,085;3;Nella norma;norma
+tot;ES;*;*;*;*;*;>=;24,086;;;4;Nella norma;norma
+mis;ES;*;*;*;*;*;<=;5,382;;;0;Deficit;alterato
+mis;ES;*;*;*;*;*;>=;5,383;<=;7,604;1;Ai limiti della norma;limite
+mis;ES;*;*;*;*;*;>=;7,605;<=;9,808;2;Nella norma medio-bassa;norma
+mis;ES;*;*;*;*;*;>=;9,809;<=;11,551;3;Nella norma;norma
+mis;ES;*;*;*;*;*;>=;11,552;;;4;Nella norma;norma
+v;ES;*;*;*;*;*;<=;1,186;;;0;Deficit;alterato
+v;ES;*;*;*;*;*;>=;1,187;<=;1,856;1;Ai limiti della norma;limite
+v;ES;*;*;*;*;*;>=;1,857;<=;2,600;2;Nella norma medio-bassa;norma
+v;ES;*;*;*;*;*;>=;2,601;<=;3,274;3;Nella norma;norma
+v;ES;*;*;*;*;*;>=;3,275;;;4;Nella norma;norma
+a;ES;*;*;*;*;*;<=;3,329;;;0;Deficit;alterato
+a;ES;*;*;*;*;*;>=;3,330;<=;4,183;1;Ai limiti della norma;limite
+a;ES;*;*;*;*;*;>=;4,184;<=;4,931;2;Nella norma medio-bassa;norma
+a;ES;*;*;*;*;*;>=;4,932;<=;5,491;3;Nella norma;norma
+a;ES;*;*;*;*;*;>=;5,492;;;4;Nella norma;norma
+l;ES;*;*;*;*;*;<=;2,966;;;0;Deficit;alterato
+l;ES;*;*;*;*;*;>=;2,967;<=;3,600;1;Ai limiti della norma;limite
+l;ES;*;*;*;*;*;>=;3,601;<=;3,862;2;Nella norma medio-bassa;norma
+l;ES;*;*;*;*;*;>=;3,863;<=;4,566;3;Nella norma;norma
+l;ES;*;*;*;*;*;>=;4,567;;;4;Nella norma;norma
+e;ES;*;*;*;*;*;<=;0,584;;;0;Deficit;alterato
+e;ES;*;*;*;*;*;>=;0,585;<=;1,378;1;Ai limiti della norma;limite
+e;ES;*;*;*;*;*;>=;1,379;<=;2,114;2;Nella norma medio-bassa;norma
+e;ES;*;*;*;*;*;>=;2,115;<=;2,651;3;Nella norma;norma
+e;ES;*;*;*;*;*;>=;2,652;;;4;Nella norma;norma
+dr;ES;*;*;*;*;*;<=;0,662;;;0;Deficit;alterato
+dr;ES;*;*;*;*;*;>=;0,663;<=;1,521;1;Ai limiti della norma;limite
+dr;ES;*;*;*;*;*;>=;1,522;<=;2,231;2;Nella norma medio-bassa;norma
+dr;ES;*;*;*;*;*;>=;2,232;<=;3,110;3;Nella norma;norma
+dr;ES;*;*;*;*;*;>=;3,111;;;4;Nella norma;norma
+o;ES;*;*;*;*;*;<=;4,289;;;0;Deficit;alterato
+o;ES;*;*;*;*;*;>=;4,290;<=;4,841;1;Ai limiti della norma;limite
+o;ES;*;*;*;*;*;>=;4,842;<=;5,024;2;Nella norma medio-bassa;norma
+o;ES;*;*;*;*;*;>=;5,025;<=;5,781;3;Nella norma;norma
+o;ES;*;*;*;*;*;>=;5,782;;;4;Nella norma;norma

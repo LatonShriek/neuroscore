@@ -78,11 +78,16 @@ cartelle().forEach((c) => {
   prova(c + ': ha casi di prova', () => assert.ok(casi.length));
   casi.forEach((k) => prova(`${c}: ${k.caso}`, () => {
     const m = test.misure.find((x) => x.id === k.misura);
-    // nei casi con prove il grezzo si scrive "v1|v2|v3", nell'ordine di prove.csv
-    const dati = m.prove && k.grezzo.includes('|')
-      ? Object.fromEntries(k.grezzo.split('|').map((v, i) => [NS.core.prove.chiave(m, m.prove.elementi[i]), v]))
-      : { [m.id]: k.grezzo };
-    const r = NS.core.motore.calcolaMisura(m, dati, { eta: num(k.eta), scol: num(k.scol), sesso: k.sesso || null });
+    // con prove il grezzo si scrive "v1|v2|v3"; per le derivate "id=valore&id=valore"
+    const dati = {};
+    (k.grezzo.includes('=') ? k.grezzo.split('&').map((x) => x.split('=')) : [[k.misura, k.grezzo]]).forEach(([id, v]) => {
+      const f = test.misure.find((x) => x.id === id);
+      assert.ok(f, 'misura sconosciuta nel caso: ' + id);
+      if (f.prove && v.includes('|')) v.split('|').forEach((y, i) => { dati[NS.core.prove.chiave(f, f.prove.elementi[i])] = y; });
+      else dati[id] = v;
+    });
+    const d = { eta: num(k.eta), scol: num(k.scol), sesso: k.sesso || null };
+    const r = NS.core.motore.calcolaTest(test, dati, d).find((x) => x.misura === m);
     if (k.atteso_corretto === 'N/D') return assert.equal(r.stato, 'nd');
     assert.equal(r.valore, num(k.atteso_corretto));
     if (k.tipo) assert.equal(r.esiti.find((e) => e.tipo === k.tipo).risultato, k.atteso_risultato);
@@ -130,6 +135,19 @@ prova('indice e totale corretto da prove: mai da un totale parziale; grezzo nel 
   const r = calc2(p3('1', '1', '1'));
   assert.equal(r[1].valore, 7);
   assert.match(NS.ui.output.elenco([{ test: t, risultati: r }]), /T — t \[FITTIZIO\]: 6 → 7/);
+});
+
+prova('derivata: dato di partenza fuori intervallo -> N/D; singola prova solo con tutte valide', () => {
+  const t = { misure: [
+    { id: 'a', trasformazione: 'nessuna', decimali: 0, min: 0, max: 10 },
+    { id: 'q', trasformazione: 'nessuna', decimali: 0, derivata: { da: ['a'], calcola: (a) => a } },
+    conProve({}),
+    { id: 'u', trasformazione: 'nessuna', decimali: 0, derivata: { da: ['x#1'], calcola: (a) => a } }] };
+  const c = (g) => NS.core.motore.calcolaTest(t, g, {});
+  assert.equal(c({ a: '11' })[1].stato, 'nd');
+  assert.equal(c(p3('1', '', ''))[3].stato, 'vuoto');
+  assert.equal(c(p3('1', '0', '9'))[3].stato, 'vuoto');
+  assert.equal(c(p3('1', '0', '0'))[3].valore, 1);
 });
 
 // 5. Output

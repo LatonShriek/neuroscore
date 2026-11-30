@@ -42,10 +42,18 @@
     let daProve = false;
     if (m.derivata) {
       // derivata.usa = 'corretto' -> parte dai punteggi corretti già calcolati
-      const parti = m.derivata.da.map((id) => (m.derivata.usa === 'corretto'
-        ? (fatti[id] && fatti[id].stato === 'ok' ? fatti[id].valore : null)
+      // un dato di partenza non valido (fuori intervallo, non numerico) blocca l'indice
+      const errato = m.derivata.da.find((id) => !id.includes('#') && fatti[id] && fatti[id].stato === 'nd' && !fatti[id].daProve && fatti[id].grezzo == null);
+      if (errato && m.derivata.usa !== 'corretto') return nd('dato di partenza non valido o incompleto: ' + errato);
+      const parti = m.derivata.da.map((id) => {
+        if (id.includes('#')) { // singola prova: solo se tutte le prove di quella misura sono valide
+          const f = fatti[id.split('#')[0]];
+          return f && f.daProve && f.grezzo != null ? numeri.leggi(grezzi[id]) : null;
+        }
+        if (m.derivata.usa === 'corretto') return fatti[id] && fatti[id].stato === 'ok' ? fatti[id].valore : null;
         // totale ottenuto dalle prove, se c'è; altrimenti il valore scritto
-        : (fatti[id] && fatti[id].daProve ? fatti[id].grezzo ?? null : numeri.leggi(grezzi[id]))));
+        return fatti[id] && fatti[id].daProve ? fatti[id].grezzo ?? null : numeri.leggi(grezzi[id]);
+      });
       if (parti.some((p) => p == null)) return { stato: 'vuoto', esiti: [] };
       g = m.derivata.calcola(...parti);
       if (!Number.isFinite(g)) return nd('valore derivato non calcolabile');
@@ -69,7 +77,9 @@
     const r = t(g, d, m);
     if (r.errore) return Object.assign(nd(r.errore), { grezzo: g, daProve });
     const valore = numeri.arrotonda(r.valore, m.decimali);
-    return { stato: 'ok', grezzo: g, daProve, valore, esiti: converti(m, valore, d) };
+    // il grezzo di un indice calcolato si mostra con un decimale in più; il calcolo usa il valore intero
+    const mostrato = m.derivata ? numeri.arrotonda(g, (m.decimali ?? 2) + 1) : g;
+    return { stato: 'ok', grezzo: mostrato, daProve, valore, esiti: converti(m, valore, d) };
   }
 
   function calcolaTest(test, grezzi, d) {

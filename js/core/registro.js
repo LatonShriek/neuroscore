@@ -10,6 +10,12 @@
     (t.misure || []).forEach((m) => {
       if (!m.id || ids.has(m.id)) err.push('id misura mancante o doppio: ' + m.id);
       if (m.derivata) m.derivata.da.forEach((x) => {
+        if (x.includes('#')) {
+          const [mid, pid] = x.split('#');
+          const f = t.misure.find((y) => y.id === mid);
+          if (!f || !f.prove || !f.prove.elementi.some((e) => e.id === pid) || !ids.has(mid)) err.push(m.id + ': prova sconosciuta o successiva ' + x);
+          return;
+        }
         if (!(t.misure.some((y) => y.id === x))) err.push(m.id + ': derivata da misura sconosciuta ' + x);
         else if (t.misure.find((y) => y.id === x).prove && !ids.has(x)) err.push(m.id + ': ' + x + ' deve venire prima');
         else if (m.derivata.usa === 'corretto' && !ids.has(x)) err.push(m.id + ': ' + x + ' deve venire prima');

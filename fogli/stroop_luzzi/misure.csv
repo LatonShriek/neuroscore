@@ -1,0 +1,13 @@
+id;nome;trasformazione;decimali;min;max;richiede;verso
+t1;T1 (s);additiva;2;0;;"eta,scol";
+e2;E2 (errori);additiva;2;0;;"eta,scol";
+t2;T2 (s);additiva;2;0;;"eta,scol";
+e3;E3 (errori);additiva;2;0;;"eta,scol";
+t3;T3 (s);additiva;2;0;;"eta,scol";
+e4;E4 (errori);additiva;2;0;;"eta,scol";
+t4;T4 (s);additiva;2;0;;"eta,scol";
+t4t3;T4 − T3;additiva;2;;;"eta,scol";
+e4e3;E4 − E3;additiva;2;;;"eta,scol";
+t4t2;T4 − T2;additiva;2;;;"eta,scol";
+e4e2;E4 − E2;additiva;2;;;"eta,scol";
+t3t1;T3 − T1;additiva;2;;;"eta,scol";
