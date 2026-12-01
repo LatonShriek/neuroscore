@@ -30,6 +30,7 @@ Differenza rispetto al modello: non c'è una baseline dei risultati vecchi, perc
 5. Ricerca delle fonti originali: trovata la correzione 2026 alla tabella 5 del MoCA (valori già giusti);
    aggiunti massimi e limiti del campione MoCA; sospesi gli ES di E2/E3 dello Stroop; inserite le Matrici
    (solo punti stampati). Controlli: 148 superati.
+   01/12: dalla RAVLT rimosse 9 voci non usate (vedi anomalie). Controlli: 139 superati.
 
 ## Cosa è andato storto
 | Fatto | Regola |

@@ -43,6 +43,6 @@ Le celle si usano come stampate. Nessuna correzione senza indicazione di Rodrigo
 - Celle sospette usate come stampate: delayed recall 15 min, >13 anni, 71+, M = 0,59; 1-wk recognition FP 9–13 (0,71 / 1,27 / 2,47 senza segno meno); 15-min recognition hits >13 71+ = 0; 1-wk hits >13 71+ = 0,27; 15-min hits-FP ratio >13 31–40 = -0,10; 1-wk hits-FP ratio >13 71+ = 0,04; 1-wk FP >13 71+ = -0,41; 15-min hits 5–8 da 0,16 a 0,15; Total 5 trials 5–8 M da 7,95 a 12,31.
 - Celle non stampate (F, 20–30, scolarità 5–8: totale, A dopo B, differito 15 min): N/D.
 - PI senza correzione: ES sul grezzo.
-- MEI 1 settimana: il Box 1 non scrive "1 settimana" accanto al richiamo; assunto il richiamo a 1 settimana.
+- Voci rimosse su richiesta di Rodrigo (01/12/2026), perché non usate: MEI 15 min, rapporto corretti-FP 15 min e tutte quelle a 1 settimana (richiamo, corretti, falsi positivi, MEI, rapporto, ALF richiamo, ALF corretti-FP). Le celle sospette di queste voci elencate sopra non sono più nell'app.
 - LOT, PI, RI richiedono tutte le cinque prove.
 - Copertura: età da 20, scolarità da 5; altrimenti N/D.
